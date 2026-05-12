@@ -1,0 +1,34 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    height: 100vh;
+}
+#formBody{
+    padding:10px;
+    background-color: brown;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 300px;
+}
+#formBody>label{
+    background-color: rgb(221, 194, 160);
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 10px;
+    
+}
+
+.error{
+    color: red;
+    font-size: 0.8rem;
+    display: block;
+}
+:user-invalid{
+    border: 3px solid red;
+}
+:user-valid{
+    border: 3px solid green;
+}

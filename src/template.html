@@ -4,8 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
 </head>
 <body>
-    
+    <form action="post" id="formBody" novalidate>
+        <label for="email"><span>email</span>
+            <input type="email" id="email" required>
+        </label>
+        <label for="Country">
+            Country
+            <select id="Country" required>
+                <option value="usa">USA</option>
+                <option value="canada">Canada</option>
+                <option value="mexico">Mexico</option>
+                <option value="Argentina">Argentina</option>
+           </select> 
+        </label>
+        <label for="Postal"><span>Postal Code</span>
+            <input type="text" id="Postal"  required>
+        </label>
+        <label for="Password"><span>Password</span>
+            <input type="password" id="Password" required>
+        </label>
+        <label for="Password2"><span>Confirm Password</span>
+            <input type="password" id="Password2" required>
+        </label>
+        <button type="button">Submit</button>
+    </form>
 </body>
 </html>
